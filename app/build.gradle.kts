@@ -12,7 +12,7 @@ android {
 
     defaultConfig {
         applicationId = "za.ac.iie.topsoccerteam"
-        minSdk = 35
+        minSdk = 26
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
